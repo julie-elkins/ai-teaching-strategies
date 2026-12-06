@@ -18,6 +18,7 @@ card:
 - [Demonstration-first instruction](strategies/demonstration-first-instruction.md)
 - [Failure-driven labs](strategies/failure-driven-labs.md)
 - [Assessment and feedback](strategies/assessment-and-feedback.md)
+- [Three evaluation claims before one score](strategies/three-evaluation-claims.md)
 - [Domain evidence and source trust](strategies/domain-evidence-and-source-trust.md)
 - [Source-to-lesson gap filling](strategies/source-to-lesson-gap-filling.md)
 - [Evaluate the control path](strategies/evaluate-the-control-path.md)
