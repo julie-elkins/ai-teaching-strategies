@@ -23,6 +23,7 @@ card:
 - [Source-to-lesson gap filling](strategies/source-to-lesson-gap-filling.md)
 - [Evaluate the control path](strategies/evaluate-the-control-path.md)
 - [Task curriculum and failure attribution](strategies/task-curriculum-and-failure-attribution.md)
+- [Customer-proxy build and defense](strategies/customer-proxy-build-and-defense.md)
 - [Instructor calibration](strategies/instructor-calibration.md)
 - [Learner adoption evidence](strategies/learner-adoption-evidence.md)
 
