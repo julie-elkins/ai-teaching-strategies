@@ -89,3 +89,4 @@ public-facing links use approved repository surfaces.
 
 The strategy text is licensed under the MIT License. Adaptations should retain
 the attribution in the repository history.
+- [One-to-many teaching with one-to-one support](strategies/one-to-many-with-one-to-one-support.md)
