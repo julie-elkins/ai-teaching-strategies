@@ -21,6 +21,7 @@ card:
 - [Three evaluation claims before one score](strategies/three-evaluation-claims.md)
 - [Domain evidence and source trust](strategies/domain-evidence-and-source-trust.md)
 - [Source-to-lesson gap filling](strategies/source-to-lesson-gap-filling.md)
+- [Paper to learning artifact](strategies/paper-to-learning-artifact.md)
 - [Evaluate the control path](strategies/evaluate-the-control-path.md)
 - [Task curriculum and failure attribution](strategies/task-curriculum-and-failure-attribution.md)
 - [Instructor calibration](strategies/instructor-calibration.md)
