@@ -82,6 +82,20 @@ The learner succeeds only if they keep the control decision, task outcome,
 evidence status, and final decision separate, and identify the missing
 postcondition in the successful-looking negative control.
 
+## Reference field lab
+
+Use the
+[Agent Reliability Field Lab](https://github.com/julie-elkins/claude-evaluation-lab/tree/main/interactive-labs)
+as the short demonstration before asking learners to run a longer executable
+lab. It gives facilitators five synthetic cases, including an allowed action
+with a wrong tool result and a complete-looking path with missing evidence.
+
+The companion
+[metadata-only harness example](https://github.com/julie-elkins/agent-assurance-harness/tree/main/examples/agent-reliability-field-lab)
+keeps the same labels in a deterministic report. Treat the browser activity as
+the learner-facing explanation and the harness output as the reproducible
+classification record.
+
 ## What this does and does not prove
 
 It proves that the learner can distinguish an execution control from a task
