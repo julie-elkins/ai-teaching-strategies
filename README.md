@@ -17,6 +17,7 @@ card:
 - [Audience calibration](strategies/audience-calibration.md)
 - [Demonstration-first instruction](strategies/demonstration-first-instruction.md)
 - [Failure-driven labs](strategies/failure-driven-labs.md)
+- [Control versus outcome](strategies/control-versus-outcome.md)
 - [Assessment and feedback](strategies/assessment-and-feedback.md)
 - [Three evaluation claims before one score](strategies/three-evaluation-claims.md)
 - [Domain evidence and source trust](strategies/domain-evidence-and-source-trust.md)
